@@ -4,7 +4,7 @@ set -euo pipefail
 tag=${1:?Missing release tag}
 dir=${2:?Missing release files}
 [[ $tag =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-repo=thimley/rookway-releases
+repo=${GITHUB_REPOSITORY:?Set GITHUB_REPOSITORY}
 name="rookway-cli-$tag.tar.gz"
 (cd "$dir" && sha256sum "$name" | cmp - SHA256SUMS)
 hash=$(cut -d' ' -f1 "$dir/SHA256SUMS")
@@ -17,10 +17,10 @@ fi
 git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 if [[ "$tag" != "$current" ]]; then
-  python3 - "$current" "$tag" "$hash" <<'PYTHON'
+  python3 - "$current" "$tag" "$hash" "$repo" <<'PYTHON'
 from pathlib import Path
 import re, sys
-current, tag, digest = sys.argv[1:]
+current, tag, digest, repo = sys.argv[1:]
 p = Path("README.md")
 s = p.read_text()
 if current not in s:
@@ -28,7 +28,7 @@ if current not in s:
 p.write_text(s.replace(current, tag))
 p = Path("install.sh")
 s = p.read_text()
-for key, value in (("tag", tag), ("sha256", digest)):
+for key, value in (("tag", tag), ("sha256", digest), ("url", f'"https://github.com/{repo}/releases/download/$tag/$archive"')):
     s, count = re.subn("^" + key + "=.*$", key + "=" + value, s, flags=re.M)
     if count != 1:
         sys.exit("Unexpected installer format")
