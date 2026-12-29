@@ -15,7 +15,7 @@ class Publish(unittest.TestCase):
             root = Path(tmp)
             repo = root / 'repo'
             repo.mkdir()
-            env = dict(os.environ, PATH=tmp + ':' + os.environ['PATH'], RUNNER_TEMP=tmp,
+            env = dict(os.environ, PATH=tmp + ':' + os.environ['PATH'], RUNNER_TEMP=tmp, GITHUB_REPOSITORY='new-owner/rookway-releases',
                        GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM='1')
             def run(*args, success=True):
                 r = subprocess.run(args, cwd=repo, env=env, capture_output=True, text=True)
@@ -25,7 +25,7 @@ class Publish(unittest.TestCase):
             run('git', 'init', '-b', 'main')
             run('git', 'remote', 'add', 'origin', '../remote')
             (repo / 'README.md').write_text('Download v1.0.0\n')
-            (repo / 'install.sh').write_text('tag=v1.0.0\nsha256=old\n')
+            (repo / 'install.sh').write_text('tag=v1.0.0\nsha256=old\nurl="https://github.com/previous/rookway-releases/releases/download/$tag/$archive"\n')
             run('git', 'add', '.')
             run('git', '-c', 'user.name=test', '-c', 'user.email=test@example.org', 'commit', '-m', 'base')
             run('git', 'push', 'origin', 'main')
@@ -74,4 +74,5 @@ else:
             run(*cmd)
             run(*cmd)
             self.assertEqual(run('git', 'rev-parse', 'origin/main'), run('git', 'rev-parse', 'v1.1.0^{commit}'))
+            self.assertIn('https://github.com/new-owner/rookway-releases/releases/download/', run('git', 'show', 'origin/main:install.sh'))
             self.assertIn('tag=v1.1.0', run('git', 'show', 'origin/main:install.sh'))
