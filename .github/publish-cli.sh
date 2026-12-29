@@ -4,7 +4,7 @@ set -euo pipefail
 tag=${1:?Missing release tag}
 dir=${2:?Missing release files}
 [[ $tag =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-repo=codingmesh/rookway-releases
+repo=thimley/rookway-releases
 name="rookway-cli-$tag.tar.gz"
 (cd "$dir" && sha256sum "$name" | cmp - SHA256SUMS)
 hash=$(cut -d' ' -f1 "$dir/SHA256SUMS")

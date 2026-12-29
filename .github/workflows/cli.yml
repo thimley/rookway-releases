@@ -35,7 +35,7 @@ jobs:
           python3 .github/check-cli.py "$tag" .candidate
 
   publish:
-    if: github.event_name == 'push' && github.repository == 'codingmesh/rookway-releases'
+    if: github.event_name == 'push' && github.repository == 'thimley/rookway-releases'
     needs: check
     permissions:
       contents: write
