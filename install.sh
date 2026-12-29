@@ -16,8 +16,8 @@ done
 [[ $(uname -s) == Darwin ]] || { echo "macOS is required." >&2; exit 1; }
 [[ $EUID != 0 ]] || { echo "Run as a regular user. The installer requests sudo locally." >&2; exit 1; }
 
-tag=v0.3.1
-sha256=514408104e7f1154fe37a623189e6697f96876da4b5d25e87cb5a0b9bf118266
+tag=v0.3.2
+sha256=a7b8ff37a057dd9fb5e534da0b7833232d168ec9f4e00700c05d026077adfbac
 archive="rookway-cli-$tag.tar.gz"
 url="https://github.com/thimley/rookway-releases/releases/download/$tag/$archive"
 # A fresh service identifier cannot replace an older installation in place.
