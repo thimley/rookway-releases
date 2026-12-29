@@ -2,13 +2,13 @@
 
 Rookway for macOS and the standalone CLI are distributed here. The desktop source is private.
 
-## Rookway for macOS · 0.29.1 preview
+## Rookway for macOS · 0.29.2 preview
 
-[Download DMG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.1/Rookway.dmg) · [Full PKG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.1/Rookway.pkg) · [Checksums and installation notes](https://github.com/thimley/rookway-releases/releases/tag/rookway-v0.29.1)
+[Download DMG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.2/Rookway.dmg) · [Full PKG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.2/Rookway.pkg) · [Checksums and installation notes](https://github.com/thimley/rookway-releases/releases/tag/rookway-v0.29.2)
 
 Apple silicon, macOS 13 or later. **Requires an existing license.** No checkout or trial is available. This preview has no Developer ID signature or Apple notarization. Gatekeeper may block it. Keep system security enabled.
 
-**Updating an existing licensed installation?** Quit Rookway and run the full PKG to update the app and background service together. The new service can restore its PF entry after a reset to the standard macOS firewall layout. Review custom root rules manually.
+**Upgrading from 0.29.0 or 0.29.1?** Download this update manually. Older previews expect the previous GitHub path. Quit Rookway before replacing the app. From 0.29.1, use the DMG to keep the existing service. From 0.29.0, use the full PKG to update the service as well.
 
 Install the disk image by dragging the app to Applications. Eject the disk image, open the installed copy, activate and choose Set Up. The full installer stages the helper for you. Both paths require administrator approval to enable protection. An independent CLI service must be removed first. Back up settings before switching.
 
