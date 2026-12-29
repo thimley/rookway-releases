@@ -4,7 +4,7 @@ Rookway for macOS and the standalone CLI are distributed here. The desktop sourc
 
 ## Rookway for macOS · 0.29.0 preview
 
-[Download DMG](https://github.com/codingmesh/rookway-releases/releases/download/rookway-v0.29.0/Rookway.dmg) · [Full PKG](https://github.com/codingmesh/rookway-releases/releases/download/rookway-v0.29.0/Rookway.pkg) · [Checksums and installation notes](https://github.com/codingmesh/rookway-releases/releases/tag/rookway-v0.29.0)
+[Download DMG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.0/Rookway.dmg) · [Full PKG](https://github.com/thimley/rookway-releases/releases/download/rookway-v0.29.0/Rookway.pkg) · [Checksums and installation notes](https://github.com/thimley/rookway-releases/releases/tag/rookway-v0.29.0)
 
 Apple silicon, macOS 13 or later. **Requires an existing license.** No checkout or trial is available. This preview has no Developer ID signature or Apple notarization. Gatekeeper may block it. Keep system security enabled.
 
@@ -14,7 +14,7 @@ The client and service verify signed Keygen machine files independently. Checks 
 
 ## Standalone CLI download
 
-[Download Rookway CLI](https://github.com/codingmesh/rookway-releases/releases/tag/v0.3.1) · [Release history](https://github.com/codingmesh/rookway-releases/releases)
+[Download Rookway CLI](https://github.com/thimley/rookway-releases/releases/tag/v0.3.1) · [Release history](https://github.com/thimley/rookway-releases/releases)
 
 ## Rookway CLI
 
@@ -33,12 +33,12 @@ archive against its pinned SHA-256 digest, and asks for administrator access
 when applying the configuration. It uses tools shipped with macOS.
 
 ```sh
-installer=$(curl -qfsSL https://raw.githubusercontent.com/codingmesh/rookway-releases/main/install.sh) && test -n "$installer" && /bin/bash -c "$installer"
+installer=$(curl -qfsSL https://raw.githubusercontent.com/thimley/rookway-releases/main/install.sh) && test -n "$installer" && /bin/bash -c "$installer"
 ```
 
 To review the script first or pin the installer itself, download it from the
-[v0.3.1 tag](https://github.com/codingmesh/rookway-releases/blob/v0.3.1/install.sh).
-The [release](https://github.com/codingmesh/rookway-releases/releases/tag/v0.3.1)
+[v0.3.1 tag](https://github.com/thimley/rookway-releases/blob/v0.3.1/install.sh).
+The [release](https://github.com/thimley/rookway-releases/releases/tag/v0.3.1)
 also contains the archive and its checksum manifest.
 
 ### Preflight and automation

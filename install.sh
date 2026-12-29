@@ -19,7 +19,7 @@ done
 tag=v0.3.1
 sha256=514408104e7f1154fe37a623189e6697f96876da4b5d25e87cb5a0b9bf118266
 archive="rookway-cli-$tag.tar.gz"
-url="https://github.com/codingmesh/rookway-releases/releases/download/$tag/$archive"
+url="https://github.com/thimley/rookway-releases/releases/download/$tag/$archive"
 # A fresh service identifier cannot replace an older installation in place.
 case " $* " in
   *" --check "*) ;;
