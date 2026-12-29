@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Rookway</title>
         <sparkle:bundleIdentifier>io.github.codingmesh.rookway</sparkle:bundleIdentifier>
         <item>
-            <title>0.29.0</title>
-            <pubDate>Sun, 20 Dec 2026 18:04:19 -0800</pubDate>
-            <sparkle:version>45</sparkle:version>
-            <sparkle:shortVersionString>0.29.0</sparkle:shortVersionString>
+            <title>0.29.1</title>
+            <pubDate>Mon, 28 Dec 2026 17:51:22 -0800</pubDate>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>0.29.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/codingmesh/rookway-releases/releases/download/rookway-v0.29.0/Rookway.dmg" length="4856832" type="application/octet-stream" sparkle:edSignature="lh4IXpFfb77iHnyhHQk+gchhB6HTYFfkW0NevHXyHkrBw7+QWpnFubiVVl3aNzZMp5VZIMQAs9erBzjx1HfYBw=="></enclosure>
+            <enclosure url="https://github.com/codingmesh/rookway-releases/releases/download/rookway-v0.29.1/Rookway.dmg" length="4858368" type="application/octet-stream" sparkle:edSignature="WdiYJzaxLcWXYkXuQq4dchQjfPXpswhTxEzNsAvJnFfXn+vYYhecYzFj2BRE87D4P7QAFRit62ran3R0aW2FBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HkTLOpw4y4INTeQvj6BJN7Eoqlz0qEC6Gc+i2dbBB/HYod1cK0EoOA5abWwGvWcGxQPwfR6xs5qR2F4UhKnBBg==
+edSignature: oxUz6J5MLYdnEpJUnXkunXZiORE4VkKgmkKEJDA5VXw31nCNA3FOoLq93sRCTUfquKYu+g7O8V5Uy8twkjT1Bw==
 length: 1224
 -->
